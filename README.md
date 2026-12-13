@@ -1,4 +1,3 @@
-```markdown
 # FarmaBajío — Administración y Escalabilidad en MongoDB
 
 Este repositorio contiene los archivos de configuración de Docker y los scripts de `mongosh` utilizados para implementar el diseño de colecciones, validación de esquemas, indexación, replicación (Replica Set) y particionamiento horizontal (Sharding) para la base de datos `farmabajio`.
