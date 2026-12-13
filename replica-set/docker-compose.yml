@@ -1,0 +1,24 @@
+services:
+  mongo1:
+    image: mongo:7
+    container_name: mongo1
+    command: ["--replSet", "rsFarma", "--bind_ip_all", "--port", "27017"]
+    ports: ["27017:27017"]
+    networks: [farma-net]
+
+  mongo2:
+    image: mongo:7
+    container_name: mongo2
+    command: ["--replSet", "rsFarma", "--bind_ip_all", "--port", "27017"]
+    ports: ["27018:27017"]
+    networks: [farma-net]
+
+  mongo3:
+    image: mongo:7
+    container_name: mongo3
+    command: ["--replSet", "rsFarma", "--bind_ip_all", "--port", "27017"]
+    ports: ["27019:27017"]
+    networks: [farma-net]
+
+networks:
+  farma-net:
